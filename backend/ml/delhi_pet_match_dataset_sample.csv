@@ -1,0 +1,9 @@
+lost_breed,lost_colour,lost_size,sighting_breed,sighting_colour,sighting_size,distance_km,hours_elapsed,same_locality,label
+Labrador,Golden,Large,Labrador,Golden,Large,0.8,6,1,1
+Persian,White,Small,Persian,White,Small,1.2,10,1,1
+Indie,Brown,Medium,Indie,Brown,Medium,2.6,20,1,1
+German Shepherd,Black,Large,Indie,Brown,Medium,9.8,80,0,0
+Siamese,Grey,Small,Persian,White,Small,6.2,48,0,0
+Labrador,Golden,Large,Labrador,Brown,Large,4.9,30,0,0
+Persian,White,Small,Persian,Grey,Small,3.8,16,1,0
+Indie,Black,Medium,Indie,Black,Medium,1.9,12,1,1
